@@ -102,15 +102,18 @@ jupyter notebook
 ```
 ## 🖥️ Run Streamlit Web App
 
-# Run the Streamlit application
+Run the Streamlit application 
+```
 streamlit run app.py
+```
 
 Once the app starts, open the browser and visit: 👉 http://localhost:8501/
 
+---
 The web app allows:
-📊 Viewing data insights
-🤖 Understanding model performance
-🔮 Predicting customer churn in real time
+- 📊 Viewing data insights
+- 🤖 Understanding model performance
+- 🔮 Predicting customer churn in real time
 ---
 
 ## 🌐 Deployment
@@ -125,11 +128,11 @@ The trained model (`.pkl`) is loaded directly into the app for real-time predict
 ---
 ## 📌 Key Learnings
 
-End-to-end ML pipeline development
-Handling categorical & numerical data
-Model comparison & evaluation
-Overfitting analysis
-Real-world ML project structuring
+- End-to-end ML pipeline development
+- Handling categorical & numerical data
+- Model comparison & evaluation
+- Overfitting analysis
+- Real-world ML project structuring
 ---
 🙌 Author
 Piyush Kumar
