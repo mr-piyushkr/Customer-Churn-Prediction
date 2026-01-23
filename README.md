@@ -133,6 +133,12 @@ The trained model (`.pkl`) is loaded directly into the app for real-time predict
 - Model comparison & evaluation
 - Overfitting analysis
 - Real-world ML project structuring
+
+---
+
+## 📄 License
+This project is licensed under the MIT License.
+
 ---
 🙌 Author
 Piyush Kumar
