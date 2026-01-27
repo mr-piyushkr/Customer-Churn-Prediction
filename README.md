@@ -13,6 +13,10 @@ This project focuses on **predicting customer churn** using multiple **machine l
 
 🔹 The project includes **data preprocessing, exploratory data analysis, model training, evaluation, and comparison** of multiple ML algorithms to select the best-performing model.
 
+🔗 GitHub Repo: [Link](https://github.com/mr-piyushkr/Customer-Churn-Prediction.git)
+
+🌐 Live Demo: [Link](https://customer-churn-prediction-gt58furz6iv5wbajz4m6y7.streamlit.app/)
+
 ---
 
 ## 🎯 Objectives
